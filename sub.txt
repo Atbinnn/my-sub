@@ -1,7 +1,9 @@
-vless://00000000-0000-0000-0000-000000000000@127.0.0.1:1080?security=none&encryption=none&type=tcp#📊 Remaining: 1023.17 GB
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:1080?security=none&encryption=none&type=tcp#📊 Remaining: 805.30 GB
 vless://00000000-0000-0000-0000-000000000000@127.0.0.1:1080?security=none&encryption=none&type=tcp#✈️ Telegram: @AtbiNNN
 vless://b538377e-c372-414d-bd02-becfed21852f@shozom.wbciran.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=shozom.wbciran.com&path=%2FpvZHraZ&security=tls&sni=shozom.wbciran.com&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20USA%20Plus%20LVegas%20Casino-%40VPNacho
+vless://b538377e-c372-414d-bd02-becfed21852f@46.8.229.148:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=shozom.wbciran.com&path=%2FpvZHraZ&security=tls&sni=shozom.wbciran.com&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20USA%20Plus%20LVegas%20Casino-%40VPNacho
 vless://b538377e-c372-414d-bd02-becfed21852f@shozom.wbciran.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=shozom.wbciran.com&path=%2Fu8cdmhq&security=tls&sni=shozom.wbciran.com&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20DE%20Plus%20Berlin%20Berghain-%40VPNacho
+vless://b538377e-c372-414d-bd02-becfed21852f@46.8.229.148:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=shozom.wbciran.com&path=%2Fu8cdmhq&security=tls&sni=shozom.wbciran.com&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20DE%20Plus%20Berlin%20Berghain-%40VPNacho
 vless://b538377e-c372-414d-bd02-becfed21852f@162.159.252.227:443?encryption=none&fp=chrome&host=shazam.wbciran.com&path=%2FusiHjIz&security=tls&sni=shazam.wbciran.com&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20USA%20Las%20Vegas%20Casino-%40VPNacho
 vless://b538377e-c372-414d-bd02-becfed21852f@162.159.249.219:443?encryption=none&fp=chrome&host=shazam.wbciran.com&path=%2FusiHjIz&security=tls&sni=shazam.wbciran.com&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20USA%20Las%20Vegas%20Casino-%40VPNacho
 vless://b538377e-c372-414d-bd02-becfed21852f@162.159.252.227:443?encryption=none&fp=chrome&host=shazam.wbciran.com&path=%2Fu7HtaBd&security=tls&sni=shazam.wbciran.com&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20USA%20Los%20Angeles%20Dogg-%40VPNacho
